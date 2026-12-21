@@ -54,7 +54,7 @@ This account gathers yesterday's projects (exercises, first sites, master's work
     <td width="50%" valign="top">
       <img src=".github/assets/products/routeo.jpg" alt="Routeo"><br>
       <b>Routeo</b><br>
-      <sub>Fleet management and tracking: trucks on the map, trips replayed, deadlines kept. Demo on request.</sub>
+      <sub>Fleet management and tracking: trucks on the map, trips replayed, deadlines kept.</sub>
     </td>
   </tr>
   <tr>

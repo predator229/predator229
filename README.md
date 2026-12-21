@@ -54,7 +54,7 @@ Ce compte rassemble les projets d'hier (exercices, premiers sites, travaux de ma
     <td width="50%" valign="top">
       <img src=".github/assets/products/routeo.jpg" alt="Routeo"><br>
       <b>Routeo</b><br>
-      <sub>Gestion et suivi de flotte : camions sur la carte, trajets rejoués, échéances tenues. Démo sur demande.</sub>
+      <sub>Gestion et suivi de flotte : camions sur la carte, trajets rejoués, échéances tenues.</sub>
     </td>
   </tr>
   <tr>
