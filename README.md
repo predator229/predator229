@@ -1,14 +1,95 @@
+<p align="center">
+  <img src=".github/assets/banner.png" alt="CyberShield Dev Solutions, par Damien Z. PADONOU" width="100%">
+</p>
 
-# 💻 Tech Stack:
-![GraphQL](https://img.shields.io/badge/-GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white) ![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Ruby](https://img.shields.io/badge/ruby-%23CC342D.svg?style=for-the-badge&logo=ruby&logoColor=white) ![Swift](https://img.shields.io/badge/swift-F54A2A?style=for-the-badge&logo=swift&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white) ![OVH](https://img.shields.io/badge/ovh-%23123F6D.svg?style=for-the-badge&logo=ovh&logoColor=#123F6D) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![Angular](https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white) ![Angular.js](https://img.shields.io/badge/angular.js-%23E23237.svg?style=for-the-badge&logo=angularjs&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Chart.js](https://img.shields.io/badge/chart.js-F5788D.svg?style=for-the-badge&logo=chart.js&logoColor=white) ![Code-Igniter](https://img.shields.io/badge/CodeIgniter-%23EF4223.svg?style=for-the-badge&logo=codeIgniter&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![jQuery](https://img.shields.io/badge/jquery-%230769AD.svg?style=for-the-badge&logo=jquery&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white) ![Livewire](https://img.shields.io/badge/livewire-%234e56a6.svg?style=for-the-badge&logo=livewire&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![NestJS](https://img.shields.io/badge/nestjs-%23E0234E.svg?style=for-the-badge&logo=nestjs&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![SASS](https://img.shields.io/badge/SASS-hotpink.svg?style=for-the-badge&logo=SASS&logoColor=white) ![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&badgeColor=010101) ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white) ![Symfony](https://img.shields.io/badge/symfony-%23000000.svg?style=for-the-badge&logo=symfony&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![Vue.js](https://img.shields.io/badge/vue.js-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D) ![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=for-the-badge&logo=WordPress&logoColor=white) ![Yarn](https://img.shields.io/badge/yarn-%232C8EBB.svg?style=for-the-badge&logo=yarn&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![GitLab CI](https://img.shields.io/badge/gitlab%20CI-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=predator229&theme=dark&hide_border=true&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=predator229&theme=dark&hide_border=true)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=predator229&theme=dark&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
+<p align="center">
+  <b>Français</b> · <a href="README.en.md">English</a>
+</p>
 
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
+<p align="center">
+  <a href="https://cybersds.fr"><img src="https://img.shields.io/badge/site-cybersds.fr-f26b1d?style=flat-square&labelColor=0e1f3a" alt="cybersds.fr"></a>
+  <a href="https://damienpadonou.cybersds.fr"><img src="https://img.shields.io/badge/portfolio-damienpadonou.cybersds.fr-1e88e5?style=flat-square&labelColor=0e1f3a" alt="Portfolio"></a>
+  <img src="https://img.shields.io/badge/bas%C3%A9%20%C3%A0-Parakou%2C%20B%C3%A9nin-f4f4f5?style=flat-square&labelColor=0e1f3a" alt="Parakou, Bénin">
+</p>
+
+### Bonjour, moi c'est Damien.
+
+Développeur full stack, ingénieur IA et diplômé d'un master en cybersécurité, je dirige **CYBERSHIELD DEV SOLUTIONS**, une entreprise de développement logiciel basée à Parakou, au Bénin. On y construit des produits numériques qui tiennent la route : sites et applications web, apps mobiles, agents d'IA, et la sécurité pensée dès le départ.
+
+Ce compte rassemble les projets d'hier (exercices, premiers sites, travaux de master) et les fondations des produits d'aujourd'hui. Chaque dépôt a son README, honnête sur ce qu'il fait et ce qu'il ne fait pas encore.
+
+## Les produits
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://comptwar.com"><img src=".github/assets/products/comptwar_landing.jpg" alt="Comptwar"></a><br>
+      <a href="https://comptwar.com"><b>Comptwar</b></a><br>
+      <sub>La boutique en ligne des commerçants : catalogue, commandes, Mobile Money et livraison, sans démarche technique.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://agent.cybersds.fr"><img src=".github/assets/products/whatsapp-agent.jpg" alt="Agent WhatsApp"></a><br>
+      <a href="https://agent.cybersds.fr"><b>Agent WhatsApp</b></a><br>
+      <sub>Un agent commercial IA sur le WhatsApp de la boutique : il répond, négocie et prend la commande. Pilote au Bénin.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://reminds.cybersds.fr"><img src=".github/assets/products/reminds.jpg" alt="Reminds"></a><br>
+      <a href="https://reminds.cybersds.fr"><b>Reminds</b></a><br>
+      <sub>Relire ses conversations Messenger en privé, sur iPhone et sur le web.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://natalis.cybersds.fr"><img src=".github/assets/products/natalis.jpg" alt="Natalis"></a><br>
+      <a href="https://natalis.cybersds.fr"><b>Natalis</b></a><br>
+      <sub>Le carnet d'anniversaires qui n'oublie personne : les proches notent leur date, le rappel arrive au bon moment.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://hush.cybersds.fr"><img src=".github/assets/products/hush.jpg" alt="Hush"></a><br>
+      <a href="https://hush.cybersds.fr"><b>Hush</b></a><br>
+      <sub>Regarder une vidéo ensemble, chacun sur son écran, à la même seconde.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <img src=".github/assets/products/routeo.jpg" alt="Routeo"><br>
+      <b>Routeo</b><br>
+      <sub>Gestion et suivi de flotte : camions sur la carte, trajets rejoués, échéances tenues.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://ctmpharma.fr"><img src=".github/assets/products/pharmadelivery.jpg" alt="CTMPharma"></a><br>
+      <a href="https://ctmpharma.fr"><b>CTMPharma</b></a><br>
+      <sub>Livraison de médicaments à domicile en France : app client, app livreur et back-office, réalisés pour un client.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://beninventureshub.cybersds.fr"><img src=".github/assets/products/benin-ventures-hub.jpg" alt="Benin Ventures Hub"></a><br>
+      <a href="https://beninventureshub.cybersds.fr"><b>Benin Ventures Hub</b></a><br>
+      <sub>L'espace privé d'un club d'investissement : projets, acteurs et échanges confidentiels.</sub>
+    </td>
+  </tr>
+</table>
+
+Et aussi : [Tiwago](https://tiwago.cybersds.fr), le carnet de voyage privé partagé avec les proches, et le [générateur de projets Angular/Nx](https://kit.cybersds.fr), bientôt disponible.
+
+## Ce qu'on sait faire
+
+| Domaine | Outils du quotidien |
+|---|---|
+| Web | Angular, Next.js, React, Vue, Laravel, Express, NestJS |
+| Mobile | Flutter, SwiftUI |
+| Données | PostgreSQL, MongoDB, MySQL, Firebase, Supabase |
+| IA | agents conversationnels, LLM, classification de texte |
+| Sécurité | revue de code, tests d'intrusion, durcissement des déploiements |
+
+## Travailler ensemble
+
+Un projet, une idée, une app à reprendre ? Tout part de [cybersds.fr](https://cybersds.fr).
 
 ---
-[![](https://visitcount.itsvg.in/api?id=predator229&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<p align="center">
+  <a href="https://cybersds.fr"><img src=".github/assets/cybershield.png" alt="CyberShield Dev Solutions" width="44"></a><br>
+  <sub>Conçu et développé par <a href="https://cybersds.fr"><b>CYBERSHIELD DEV SOLUTIONS</b></a> · Parakou, Bénin</sub>
+</p>
